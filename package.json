@@ -1,9 +1,12 @@
 {
-  "name": "freepik-mcp",
+  "name": "@iflow-mcp/freepik-mcp",
   "version": "0.1.0",
   "description": "MCP server for interacting with Freepik's API",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "freepik-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "dev": "tsc -w",

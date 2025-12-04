@@ -22,6 +22,9 @@ if (!API_KEY) {
   throw new Error('FREEPIK_API_KEY environment variable is required');
 }
 
+// Type assertion since we've checked it exists
+const apiKey: string = API_KEY;
+
 class FreepikServer {
   private server: Server;
   private client: FreepikClient;
@@ -40,7 +43,7 @@ class FreepikServer {
       }
     );
 
-    this.client = new FreepikClient({ apiKey: API_KEY });
+    this.client = new FreepikClient({ apiKey: apiKey });
 
     this.setupToolHandlers();
     
